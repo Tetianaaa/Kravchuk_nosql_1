@@ -1,0 +1,15 @@
+.env
+
+dataset.csv
+*.zip
+
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+kaggle.json
+
+.vscode/
+.idea/
+.DS_Store
